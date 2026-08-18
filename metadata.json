@@ -1,0 +1,6 @@
+{
+  "name": "The Isometric Mini-World",
+  "description": "An interactive 3D Isometric Mini-World portfolio showcase featuring stylized low-poly dioramas, interactive POIs, day/night cycles, weather systems, mini-rover exploration, and diorama builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
